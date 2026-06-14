@@ -212,3 +212,122 @@ body {
         font-size: 32px;
     }
 }
+/* About Section */
+.about {
+    padding: 100px 0;
+    background-color: #fff;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    text-align: left;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: 30px;
+    right: -20px;
+    background: #FF8C42;
+    color: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(255, 140, 66, 0.3);
+}
+
+.experience-badge h3 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.experience-badge p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.section-title-left {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-desc {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.about-features {
+    margin-bottom: 40px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.feature-icon {
+    width: 24px;
+    height: 24px;
+    background: #FF8C42;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.feature-item span {
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.btn-learn {
+    text-decoration: none;
+    background-color: #FF8C42;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-learn:hover {
+    background-color: #e67a2f;
+    transform: translateY(-2px);
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .experience-badge {
+        right: 10px;
+        bottom: 10px;
+    }
+    .section-title-left {
+        font-size: 32px;
+    }
+}
