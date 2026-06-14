@@ -10,7 +10,7 @@ body {
 /* Navbar style */
 .navbar {
     width: 100%;
-    padding: 20px 0;
+    padding: 25px 0;
     position: absolute;
     top: 0;
     left: 0;
@@ -57,4 +57,68 @@ body {
 }                    
 .btn-book:hover {
     background-color: #e67a2f;
+}
+/* Hero Section Styles */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=2074') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    color: #f1f1f1;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-primary {
+    text-decoration: none;
+    background-color: #FF8C42;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-secondary {
+    text-decoration: none;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #e67a2f;
+}
+
+.btn-secondary:hover {
+    background-color: #fff;
+    color: #333;
 }
