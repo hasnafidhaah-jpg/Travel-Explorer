@@ -7,3 +7,54 @@ body {
     font-family: 'Poppins', sans-serif;
     color: #333;
 }
+/* Navbar style */
+.navbar {
+    width: 100%;
+    padding: 20px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+.nav-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-logo h2 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-link:hover, .nav-link.active {
+    color: #ff8c42;
+}
+.btn-book {
+    text-decoration: none;
+    padding: 12px 28px;
+    background-color: #ff8c42;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}                    
+.btn-book:hover {
+    background-color: #e67a2f;
+}
