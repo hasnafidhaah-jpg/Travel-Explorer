@@ -122,3 +122,93 @@ body {
     background-color: #fff;
     color: #333;
 }
+/* Popular Destinations Section */
+.destinations {
+    padding: 100px 0;
+    background-color: #f9f9f9;
+}
+
+.section-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #FF8C42;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 60px;
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.dest-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.dest-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.dest-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.dest-info {
+    padding: 25px;
+}
+
+.dest-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.dest-info p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.dest-link {
+    text-decoration: none;
+    color: #FF8C42;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.dest-link:hover {
+    color: #e67a2f;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+    .section-title {
+        font-size: 32px;
+    }
+}
